@@ -1,0 +1,60 @@
+[2025-12-07T13:42:22.758+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-07T13:42:22.818+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: hospital_elt_pipeline.ingest_data_to_bronze scheduled__2025-12-06T00:00:00+00:00 [queued]>
+[2025-12-07T13:42:22.828+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: hospital_elt_pipeline.ingest_data_to_bronze scheduled__2025-12-06T00:00:00+00:00 [queued]>
+[2025-12-07T13:42:22.829+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-12-07T13:42:22.843+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): ingest_data_to_bronze> on 2025-12-06 00:00:00+00:00
+[2025-12-07T13:42:22.854+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'hospital_elt_pipeline', 'ingest_data_to_bronze', 'scheduled__2025-12-06T00:00:00+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/elt_hospitalar.py', '--cfg-path', '/tmp/tmpv538g6_t']
+[2025-12-07T13:42:22.857+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=385) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-12-07T13:42:22.857+0000] {standard_task_runner.py:91} INFO - Job 2: Subtask ingest_data_to_bronze
+[2025-12-07T13:42:22.857+0000] {standard_task_runner.py:63} INFO - Started process 394 to run task
+[2025-12-07T13:42:22.910+0000] {task_command.py:426} INFO - Running <TaskInstance: hospital_elt_pipeline.ingest_data_to_bronze scheduled__2025-12-06T00:00:00+00:00 [running]> on host 4d71f8af7a1c
+[2025-12-07T13:42:23.005+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data_engineer' AIRFLOW_CTX_DAG_ID='hospital_elt_pipeline' AIRFLOW_CTX_TASK_ID='ingest_data_to_bronze' AIRFLOW_CTX_EXECUTION_DATE='2025-12-06T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-12-06T00:00:00+00:00'
+[2025-12-07T13:42:23.006+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-07T13:42:23.944+0000] {logging_mixin.py:188} INFO - Gerando 550000 registros de dados hospitalares...
+[2025-12-07T13:42:40.938+0000] {logging_mixin.py:188} INFO - Arquivo gerado com sucesso em: /opt/***/data/bronze/hospital_admissions.csv
+[2025-12-07T13:42:41.034+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-12-07T13:42:41.035+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-07T13:42:41.049+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=hospital_elt_pipeline, task_id=ingest_data_to_bronze, run_id=scheduled__2025-12-06T00:00:00+00:00, execution_date=20251206T000000, start_date=20251207T134222, end_date=20251207T134241
+[2025-12-07T13:42:41.105+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-12-07T13:42:41.141+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-12-07T13:42:41.145+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-12-07T14:09:57.149+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-07T14:09:57.179+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: hospital_elt_pipeline.ingest_data_to_bronze scheduled__2025-12-06T00:00:00+00:00 [queued]>
+[2025-12-07T14:09:57.187+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: hospital_elt_pipeline.ingest_data_to_bronze scheduled__2025-12-06T00:00:00+00:00 [queued]>
+[2025-12-07T14:09:57.188+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-12-07T14:09:57.202+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): ingest_data_to_bronze> on 2025-12-06 00:00:00+00:00
+[2025-12-07T14:09:57.211+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'hospital_elt_pipeline', 'ingest_data_to_bronze', 'scheduled__2025-12-06T00:00:00+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/elt_hospitalar.py', '--cfg-path', '/tmp/tmpxvf73vcz']
+[2025-12-07T14:09:57.218+0000] {standard_task_runner.py:91} INFO - Job 2: Subtask ingest_data_to_bronze
+[2025-12-07T14:09:57.220+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=190) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-12-07T14:09:57.221+0000] {standard_task_runner.py:63} INFO - Started process 199 to run task
+[2025-12-07T14:09:57.283+0000] {task_command.py:426} INFO - Running <TaskInstance: hospital_elt_pipeline.ingest_data_to_bronze scheduled__2025-12-06T00:00:00+00:00 [running]> on host ac77f93c3efc
+[2025-12-07T14:09:57.377+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data_engineer' AIRFLOW_CTX_DAG_ID='hospital_elt_pipeline' AIRFLOW_CTX_TASK_ID='ingest_data_to_bronze' AIRFLOW_CTX_EXECUTION_DATE='2025-12-06T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-12-06T00:00:00+00:00'
+[2025-12-07T14:09:57.379+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-07T14:09:57.660+0000] {logging_mixin.py:188} INFO - Gerando 550000 registros de dados hospitalares...
+[2025-12-07T14:10:16.367+0000] {logging_mixin.py:188} INFO - Arquivo gerado com sucesso em: /opt/***/data/bronze/hospital_admissions.csv
+[2025-12-07T14:10:16.443+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-12-07T14:10:16.444+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-07T14:10:16.462+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=hospital_elt_pipeline, task_id=ingest_data_to_bronze, run_id=scheduled__2025-12-06T00:00:00+00:00, execution_date=20251206T000000, start_date=20251207T140957, end_date=20251207T141016
+[2025-12-07T14:10:16.536+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-12-07T14:10:16.571+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-12-07T14:10:16.574+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-12-07T14:26:00.960+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-07T14:26:00.994+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: hospital_elt_pipeline.ingest_data_to_bronze scheduled__2025-12-06T00:00:00+00:00 [queued]>
+[2025-12-07T14:26:01.003+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: hospital_elt_pipeline.ingest_data_to_bronze scheduled__2025-12-06T00:00:00+00:00 [queued]>
+[2025-12-07T14:26:01.004+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-12-07T14:26:01.016+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): ingest_data_to_bronze> on 2025-12-06 00:00:00+00:00
+[2025-12-07T14:26:01.027+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'hospital_elt_pipeline', 'ingest_data_to_bronze', 'scheduled__2025-12-06T00:00:00+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/elt_hospitalar.py', '--cfg-path', '/tmp/tmptpuivl07']
+[2025-12-07T14:26:01.031+0000] {standard_task_runner.py:91} INFO - Job 2: Subtask ingest_data_to_bronze
+[2025-12-07T14:26:01.030+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=190) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-12-07T14:26:01.031+0000] {standard_task_runner.py:63} INFO - Started process 199 to run task
+[2025-12-07T14:26:01.087+0000] {task_command.py:426} INFO - Running <TaskInstance: hospital_elt_pipeline.ingest_data_to_bronze scheduled__2025-12-06T00:00:00+00:00 [running]> on host 9b6d92293167
+[2025-12-07T14:26:01.170+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data_engineer' AIRFLOW_CTX_DAG_ID='hospital_elt_pipeline' AIRFLOW_CTX_TASK_ID='ingest_data_to_bronze' AIRFLOW_CTX_EXECUTION_DATE='2025-12-06T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-12-06T00:00:00+00:00'
+[2025-12-07T14:26:01.172+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-07T14:26:01.371+0000] {logging_mixin.py:188} INFO - Gerando 550000 registros de dados hospitalares...
+[2025-12-07T14:26:20.431+0000] {logging_mixin.py:188} INFO - Arquivo gerado com sucesso em: /opt/***/data/bronze/hospital_admissions.csv
+[2025-12-07T14:26:20.558+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-12-07T14:26:20.560+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-07T14:26:20.590+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=hospital_elt_pipeline, task_id=ingest_data_to_bronze, run_id=scheduled__2025-12-06T00:00:00+00:00, execution_date=20251206T000000, start_date=20251207T142600, end_date=20251207T142620
+[2025-12-07T14:26:20.684+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-12-07T14:26:20.727+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-12-07T14:26:20.730+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
